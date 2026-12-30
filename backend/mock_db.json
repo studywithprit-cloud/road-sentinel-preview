@@ -1,0 +1,24 @@
+{
+  "vehicles": [
+    {
+      "plate": "DEMO-001",
+      "violations": 1,
+      "category": "car"
+    },
+    {
+      "plate": "DEMO-002",
+      "violations": 4,
+      "category": "truck"
+    },
+    {
+      "plate": "DEMO-003",
+      "violations": 0,
+      "category": "bike"
+    },
+    {
+      "plate": "DEMO-004",
+      "violations": 2,
+      "category": "car"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+SQLAlchemy
+python-multipart
+httpx
+opencv-python-headless
+numpy
